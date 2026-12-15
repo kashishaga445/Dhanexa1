@@ -1,0 +1,6 @@
+{
+  "name": "Linden Social",
+  "description": "Verified non-sexual social companionship and public event-accompaniment platform with KYC verification, safety check-ins, and compliance auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
