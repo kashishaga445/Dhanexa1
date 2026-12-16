@@ -45,7 +45,7 @@ const STORAGE_KEYS = {
   reports: 'linden_reports_v12',
   logs: 'linden_compliance_logs_v12',
   safety: 'linden_safety_settings_v12',
-  hotelReviews: 'linden_hotel_reviews_v15',
+  hotelReviews: 'linden_hotel_reviews_v16',
   paymentPrefs: 'linden_payment_prefs_v1',
 };
 
